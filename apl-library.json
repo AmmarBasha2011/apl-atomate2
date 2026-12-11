@@ -1,0 +1,20 @@
+{
+  "name": "atomate2",
+  "package": "atomate2",
+  "version": "1.0.0",
+  "title": "مكتبة atomate2 للغة APL",
+  "description": "مكتبة atomate2 للغة APL. كلمات عربية للغة APL تلف حزمة atomate2.",
+  "entry": "atomate2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "atomate2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "atomate2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-atomate2"
+}
