@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة atomate2 للغة APL
 
 مكتبة atomate2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `atomate2`.
